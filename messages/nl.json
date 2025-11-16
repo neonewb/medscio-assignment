@@ -1,0 +1,18 @@
+{
+    "HomePage": {
+        "metaTitle": "Medscio - Betrouwbare en slimme zorgdata standaardisatie",
+        "metaDescription": "Voortgekomen uit de Nederlandse zorg, combineert Medscio zorginhoudelijke expertise met slimme AI technologie om zorgdata te standaardiseren voor betekenisvolle uitwisseling en hergebruik: de basis voor toekomstbestendige zorg",
+        "headerTitle": "Beschikbare laboratoriumbepalingen",
+        "searchLabel": "Zoek naar testnaam",
+        "searchPlaceholder": "Bijvoorbeeld: 'Troponin'",
+        "sortByDate": "Sorteren op datum",
+        "newestFirst": "Nieuwste eerst",
+        "oldestFirst": "Oudste eerst",
+        "loading": "Laden...",
+        "noResults": "Geen resultaten gevonden",
+        "errorShortQuery": "Voer minimaal 2 karakters in",
+        "errorGeneral": "Er is een fout opgetreden bij het ophalen van de resultaten",
+        "loinc": "LOINC:",
+        "version": "Versie:"
+    }
+}

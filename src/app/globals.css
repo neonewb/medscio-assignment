@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --background: #15343d;
+  --foreground: #fff;
+  --text: #595959;
+  --accent: #00a970;
+  --header-height: 75px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--wix-madefor-text);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--wix-madefor-text), sans-serif;
+}

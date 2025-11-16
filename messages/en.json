@@ -1,0 +1,18 @@
+{
+    "HomePage": {
+        "metaTitle": "Medscio - Reliable and smart healthcare data standardization",
+        "metaDescription": "Medscio combines healthcare expertise with AI to standardize healthcare data for meaningful reuse and exchange: the foundation of future-proof care",
+        "headerTitle": "Available laboratory tests",
+        "searchLabel": "Search by test name",
+        "searchPlaceholder": "For example: 'Troponin'",
+        "sortByDate": "Sort by date",
+        "newestFirst": "Newest first",
+        "oldestFirst": "Oldest first",
+        "loading": "Loading...",
+        "noResults": "No results found",
+        "errorShortQuery": "Please enter at least 2 characters",
+        "errorGeneral": "An error occurred while fetching results",
+        "loinc": "LOINC:",
+        "version": "Version:"
+    }
+}
