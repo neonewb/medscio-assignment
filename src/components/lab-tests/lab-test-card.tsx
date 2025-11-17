@@ -1,6 +1,7 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
+import { Chip } from '@/components/ui/chip'
 import { Typography } from '@/components/ui/typography'
 import type { Terminology } from '@/types'
 
@@ -17,41 +18,23 @@ export function LabTestCard({ terminology }: LabTestCardProps) {
     })
 
     return (
-        <article className='bg-foreground/10 backdrop-blur rounded-lg shadow-lg border border-foreground/20 overflow-hidden hover:shadow-xl transition-shadow duration-200'>
-            <div className='p-4'>
-                <div className='flex justify-between flex-col sm:flex-row items-start gap-4 mb-3'>
-                    <div className='flex-1'>
-                        <Typography
-                            Tag='h3'
-                            size='xl'
-                            weight='semibold'
-                            className='leading-tight'
-                        >
-                            {terminology.longCommonName}
-                        </Typography>
-                    </div>
-                    <div className='shrink-0 text-right'>
-                        <Typography
-                            size='sm'
-                            weight='semibold'
-                            className='mr-2'
-                        >
+        <article className='bg-foreground/10 backdrop-blur rounded-lg shadow-lg border border-foreground/20 overflow-hidden transition-shadow duration-200 p-4'>
+            <div className='flex flex-col gap-4 mb-3'>
+                <Typography Tag='h3' size='xl' weight='semibold'>
+                    {terminology.component}
+                </Typography>
+                <div className='flex flex-wrap items-center gap-2'>
+                    <Chip icon='calendar'>
+                        <Typography size='sm' weight='semibold'>
                             {formattedDate}
                         </Typography>
-                    </div>
-                </div>
-                <div className='flex flex-wrap items-center gap-2'>
-                    <Chip>
+                    </Chip>
+                    <Chip icon='flask-round'>
                         <Typography size='sm' weight='semibold'>
                             {terminology.class}
                         </Typography>
                     </Chip>
-                    <Chip>
-                        <Typography size='sm' weight='semibold'>
-                            {terminology.component}
-                        </Typography>
-                    </Chip>
-                    <Chip>
+                    <Chip icon='info'>
                         <Typography size='sm'>{t('loinc')}</Typography>
                         <Typography
                             size='sm'
@@ -61,26 +44,21 @@ export function LabTestCard({ terminology }: LabTestCardProps) {
                             {terminology.id}
                         </Typography>
                     </Chip>
-                    <Chip>
+                    <Chip icon='history'>
                         <Typography size='sm'>{t('version')}</Typography>
                         <Typography
                             size='sm'
                             weight='semibold'
-                            className='ml-1'
+                            className='block ml-1'
                         >
                             {terminology.version}
                         </Typography>
                     </Chip>
                 </div>
             </div>
+            <Typography size='xl' weight='semibold'>
+                {terminology.longCommonName}
+            </Typography>
         </article>
-    )
-}
-
-function Chip({ children }: { children: React.ReactNode }) {
-    return (
-        <div className='bg-foreground/10 px-2.5 py-1 rounded-md'>
-            {children}
-        </div>
     )
 }

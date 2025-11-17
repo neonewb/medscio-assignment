@@ -140,7 +140,7 @@ describe('searchLabTests', () => {
 
     it('returns err("internal") when data loading fails', async () => {
         mockedReadFile.mockRejectedValueOnce(new Error('boom'))
-        const errSpy = jest.spyOn(console, 'error').mockImplementation(() => { })
+        const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {})
 
         const res = await searchLabTests('Tr')
 
@@ -154,7 +154,7 @@ describe('searchLabTests', () => {
         mockedReadFile.mockResolvedValueOnce(
             JSON.stringify({ terminologies: null }),
         )
-        const errSpy = jest.spyOn(console, 'error').mockImplementation(() => { })
+        const errSpy = jest.spyOn(console, 'error').mockImplementation(() => {})
 
         const res = await searchLabTests('Tr')
 

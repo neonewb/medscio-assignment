@@ -4,7 +4,7 @@ import Image from 'next/image'
 import { useTransition } from 'react'
 import { setLocale } from '@/lib/set-locale'
 import type { Locale } from '@/types'
-import { Typography } from './ui/typography'
+import { Typography } from '@/components/ui/typography'
 
 type LocaleConfig = {
     code: Locale

@@ -1,8 +1,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { getTranslations } from 'next-intl/server'
-import { LangSwitcher } from './lang-switcher'
-import { Typography } from './ui/typography'
+import { LangSwitcher } from '@/components/lang-switcher'
+import { Typography } from '@/components/ui/typography'
 
 export async function Header({ locale }: { locale: string }) {
     const t = await getTranslations({
